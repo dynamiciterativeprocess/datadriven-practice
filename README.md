@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stormy_fox_2587), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Department Spend Difference](./practice/sql/department-spend-difference) | SQL | Easy | 2026-12-23 |
+| [The Learning Years](./practice/sql/the-learning-years) | SQL | Easy | 2026-12-23 |
 | [Deep Pockets](./practice/sql/deep-pockets) | SQL | Easy | 2026-12-23 |
 | [Many Receipts, Few Faces](./practice/sql/many-receipts-few-faces) | SQL | Easy | 2026-12-23 |
 
